@@ -30,10 +30,9 @@
 
 | Projeto | Detalhes |
 | :--- | :--- |
+| **[Productify](https://github.com/Fabio-Costa11/Productify-App)** | App Android para gerir tarefas e hábitos: prioridades, prazos, categorias, histórico, temporizador de foco e lembretes. Dados locais, tema claro/escuro, PT/EN.<br>🛠️ Kotlin, XML, MVVM, Room, Hilt, Navigation, coroutines |
 | **[Pantry](https://github.com/Fabio-Costa11/Pantry)** | Projeto escolar (2018). App Android para gerir a despensa, listas de compras e supermercados, com base de dados local (SQLite) e Google Maps.<br>🛠️ Java, Android SDK |
 | **[Home](https://github.com/Fabio-Costa11/Home)** | Projeto escolar (2018). Protótipo de app de casa inteligente para gerir divisões e dispositivos (luzes, portas, estores, ar condicionado) através de um serviço online.<br>🛠️ Java, Android SDK, Volley |
-
-🚧 **Em desenvolvimento:** novo projeto Android em Kotlin. Em breve aqui.
 
 ---
 
