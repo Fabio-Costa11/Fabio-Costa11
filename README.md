@@ -1,18 +1,12 @@
 <div align="center">
   <h1>📱 Olá, eu sou o Fábio Costa! 👋</h1>
   <h3>Mobile Developer (Android / iOS / Cross-Platform)</h3>
-  
-  <p>Transformo ideias em aplicações móveis intuitivas e performantes. Baseado em Braga 🇵🇹.</p>
+
+  <p>Desenvolvo aplicações móveis, com foco atual em Android nativo (Kotlin). Baseado em Braga 🇵🇹.</p>
 
   <p>
-    <a href="https://linkedin.com/in/seu-linkedin" target="_blank">
-      <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:teuemail@gmail.com">
+    <a href="mailto:fjvc.apps@gmail.com">
       <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-    </a>
-     <a href="https://opensea.io/SpontaneousArt" target="_blank">
-      <img src="https://img.shields.io/badge/-OpenSea-2081E2?style=for-the-badge&logo=opensea&logoColor=white" alt="OpenSea">
     </a>
   </p>
 </div>
@@ -23,18 +17,20 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,android,flutter,dart,react,firebase,git,figma&perline=8" />
+    <img src="https://skillicons.dev/icons?i=kotlin,android,java,flutter,dart,react,firebase,git,figma&perline=9" />
   </a>
 </div>
 
 ---
 
-### 📲 Projetos em Destaque
+### 📲 Projetos
 
-| 📱 Demo / UI | ℹ️ Detalhes do Projeto |
-| :---: | :--- |
-| <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjR/giphy.gif" width="150" /> | **Pantry (Projeto Escolar)**<br><br>Aplicação Android para gestão de inventário doméstico e despensa.<br><br>🛠️ **Tech:** Java, Android SDK<br>🔗 **Link:** [Ver Repositório](https://github.com/Fabio-Costa11/Pantry) |
-| <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjR/giphy.gif" width="150" /> | **Outro Projeto (Ex: App de Clima)**<br><br>Descrição breve da aplicação e da sua funcionalidade principal.<br><br>🛠️ **Tech:** Kotlin, Jetpack Compose, API<br>🔗 **Link:** [Ver Repositório](#) |
+| Projeto | Detalhes |
+| :--- | :--- |
+| **[Pantry](https://github.com/Fabio-Costa11/Pantry)** | Projeto escolar (2018). App Android para gerir a despensa, listas de compras e supermercados, com base de dados local (SQLite) e Google Maps.<br>🛠️ Java, Android SDK |
+| **[Home](https://github.com/Fabio-Costa11/Home)** | Projeto escolar (2018). Protótipo de app de casa inteligente para gerir divisões e dispositivos (luzes, portas, estores, ar condicionado) através de um serviço online.<br>🛠️ Java, Android SDK, Volley |
+
+🚧 **Em desenvolvimento:** novo projeto Android em Kotlin. Em breve aqui.
 
 ---
 
