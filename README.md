@@ -31,7 +31,7 @@
 | Projeto | Detalhes |
 | :--- | :--- |
 | **[Productify](https://github.com/Fabio-Costa11/Productify-App)** | App Android para gerir tarefas e hábitos: prioridades, prazos, categorias, histórico, temporizador de foco e lembretes. Dados locais, tema claro/escuro, PT/EN. 110 testes automáticos (unitários + Room) e CI no GitHub Actions.<br>🛠️ Kotlin, XML, MVVM, Room, Hilt, Navigation, coroutines, JUnit, Truth |
-| **[CamX](https://github.com/Fabio-Costa11/CamX)** | App Android de vistoria fotográfica com prova de hora e local: marca de água com matrícula, GPS e hora NTP, hash SHA-256 de cada foto e relatório partilhável. Testada num telemóvel real.<br>🛠️ Kotlin, Jetpack Compose, CameraX, Fused Location, DataStore, MVVM |
+| **[CamX](https://github.com/Fabio-Costa11/CamX)** | App Android de vistoria fotográfica com prova de hora e local: marca de água com matrícula, GPS e hora NTP, hash SHA-256 de cada foto e relatório partilhável. Testada num telemóvel real, com testes JVM e CI no GitHub Actions.<br>🛠️ Kotlin, Jetpack Compose, CameraX, Fused Location, DataStore, MVVM, JUnit |
 | **[Pantry](https://github.com/Fabio-Costa11/Pantry)** | Projeto escolar (2018). App Android para gerir a despensa, listas de compras e supermercados, com base de dados local (SQLite) e Google Maps.<br>🛠️ Java, Android SDK |
 | **[Home](https://github.com/Fabio-Costa11/Home)** | Projeto escolar (2018). Protótipo de app de casa inteligente para gerir divisões e dispositivos (luzes, portas, estores, ar condicionado) através de um serviço online.<br>🛠️ Java, Android SDK, Volley |
 
