@@ -14,7 +14,7 @@
   </p>
 </div>
 
-> 🇬🇧 **In English:** Native Android developer based in Braga, Portugal. I build apps in Kotlin with MVVM, Room, Hilt, Jetpack Compose and CameraX, backed by automated tests and GitHub Actions CI. Featured work: **CamX**, a photo inspection app that stamps each photo with plate, GPS and NTP time and identifies it by a SHA-256 hash; and **Productify**, a task and habit tracker with 168 automated tests, published on Google Play.
+> 🇬🇧 **In English:** Native Android developer based in Braga, Portugal. I build apps in Kotlin with MVVM, Room, Hilt, Jetpack Compose and CameraX, backed by automated tests and GitHub Actions CI. Featured work: **CamX**, a photo inspection app that stamps each photo with plate, GPS and NTP time and identifies it by a SHA-256 hash; and **Productify**, a privacy-first task and habit tracker with statistics, a home-screen widget and backup, 246 automated tests, published on Google Play.
 
 ---
 
@@ -37,6 +37,6 @@
 | Projeto | Detalhes |
 | :--- | :--- |
 | **[CamX](https://github.com/Fabio-Costa11/CamX)** · [📥 APK](https://github.com/Fabio-Costa11/CamX/releases/latest) | App Android de vistoria fotográfica com prova de hora e local: marca de água com matrícula, GPS e hora NTP, hash SHA-256 de cada foto e relatório partilhável. Testada num telemóvel real, com 61 testes automáticos (42 JVM + 19 de UI) e CI no GitHub Actions.<br>🛠️ Kotlin, Jetpack Compose, CameraX, Fused Location, DataStore, MVVM, JUnit |
-| **[Productify](https://github.com/Fabio-Costa11/Productify-App)** · [📲 Google Play](https://play.google.com/store/apps/details?id=com.fjvc.productify) | App Android para gerir tarefas e hábitos: prioridades, prazos, categorias, histórico, temporizador de foco e lembretes. Dados locais, tema claro/escuro, PT/EN. 168 testes automáticos (120 unitários + 48 instrumentados com Room) e CI no GitHub Actions.<br>🛠️ Kotlin, XML, MVVM, Room, Hilt, Navigation, coroutines, JUnit, Truth |
+| **[Productify](https://github.com/Fabio-Costa11/Productify-App)** · [📲 Google Play](https://play.google.com/store/apps/details?id=com.fjvc.productify) | App Android para gerir tarefas e hábitos, com privacidade total (sem conta nem anúncios): estatísticas e sequências, widget "Hoje" no ecrã inicial, cópia de segurança e exportação CSV, Material 3 com cores do sistema. 246 testes automáticos (192 unitários + 54 instrumentados) e CI no GitHub Actions.<br>🛠️ Kotlin, XML, Material 3, MVVM, Room, Hilt, Navigation, coroutines, RemoteViews, JUnit, Truth |
 | **[Pantry](https://github.com/Fabio-Costa11/Pantry)** | Projeto escolar (2018). App Android para gerir a despensa, listas de compras e supermercados, com base de dados local (SQLite) e Google Maps.<br>🛠️ Java, Android SDK |
 | **[Home](https://github.com/Fabio-Costa11/Home)** | Projeto escolar (2018). Protótipo de app de casa inteligente para gerir divisões e dispositivos (luzes, portas, estores, ar condicionado) através de um serviço online.<br>🛠️ Java, Android SDK, Volley |
